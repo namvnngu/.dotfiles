@@ -1,6 +1,9 @@
 AI|[Reading] The Bitter Lesson|http://incompleteideas.net/IncIdeas/BitterLesson.html
 AI|[Tool] Detect AI-generated images|https://sightengine.com/detect-ai-generated-images
+AI|[Tool] llama.cpp: LLM inference in C/C++|https://github.com/ggml-org/llama.cpp
 AI|[Tool] llamafile: Distribute and run LLMs with a single file|https://github.com/mozilla-ai/llamafile
+AI|[Tool] lmstudio: The agent for your computer|https://lmstudio.ai
+AI|[Tool] ollama: The most popular way to build with open models|https://ollama.com
 AI|[Tool] Your AI-Free Content Deserves a Badge|https://notbyai.fyi
 Assembly|flat assembler: An assembler for x86 architecture processors|https://flatassembler.net
 Assembly|NASM: An assembler for the x86 CPU architecture portable to nearly every modern platform|https://nasm.us
@@ -46,19 +49,19 @@ Clojure|[Lib] cljfx: Declarative, functional and extensible wrapper of JavaFX in
 Clojure|[Lib] component: Managed lifecycle of stateful objects|https://github.com/stuartsierra/component
 Clojure|[Lib] duct: A server-side framework|https://duct-framework.org
 Clojure|[Lib] honeysql: Turn Clojure data structures into SQL|https://github.com/seancorfield/honeysql
+Clojure|[Lib] http-kit: A simple, high-performance event-driven HTTP client+server for Clojure|https://github.com/http-kit/http-kit
 Clojure|[Lib] kit: A lightweight, modular framework for scalable web development|https://kit-clj.github.io
 Clojure|[Lib] malli: High-performance data-driven schemas|https://github.com/metosin/malli
 Clojure|[Lib] next.jdbc: A modern low-level Clojure wrapper for JDBC-based access to databases|https://github.com/seancorfield/next-jdbc
 Clojure|[Lib] pedestal: A sturdy and reliable base for services, APIs, and applications|https://pedestal.io
 Clojure|[Lib] plotje: Composable plotting|https://scicloj.github.io/plotje
+Clojure|[Lib] re-frame: A ClojureScript framework for building user interfaces, leveraging React|https://day8.github.io/re-frame
 Clojure|[Lib] reagami: A minimal zero-deps Reagent-like in Squint and ClojureScript|https://github.com/borkdude/reagami
 Clojure|[Lib] reagent: Minimalistic React for ClojureScript|https://reagent-project.github.io
-Clojure|[Lib] re-frame: A ClojureScript framework for building user interfaces, leveraging React|https://day8.github.io/re-frame
-Clojure|[Lib] replicant: A data-driven rendering library for Clojure(Script) that renders hiccup to DOM or to strings|https://replicant.fun
 Clojure|[Lib] reitit: A fast data-driven router|https://github.com/metosin/reitit
+Clojure|[Lib] replicant: A data-driven rendering library for Clojure(Script) that renders hiccup to DOM or to strings|https://replicant.fun
 Clojure|[Lib] ring: A Clojure web applications library inspired by Python's WSGI and Ruby's Rack|https://github.com/ring-clojure/ring
 Clojure|[Lib] rj9a: An enhanced version of jetty adapter for ring|https://github.com/sunng87/ring-jetty9-adapter
-Clojure|[Lib] http-kit: A simple, high-performance event-driven HTTP client+server for Clojure|https://github.com/http-kit/http-kit
 Clojure|[Tool] figwheel: Build your ClojureScript code, and hot load it as you are coding|https://figwheel.org
 Clojure|[Tool] shadow-cljs: Compile your ClojureScript code with a focus on simplicity and ease of use|https://github.com/thheller/shadow-cljs
 Common Lisp|[Lib] barium: An X Window System toolkit for Common|https://tomscii.sig7.se/barium
@@ -333,6 +336,7 @@ Programming|[Reading] Github Ranking: A list of the most github stars and forks 
 Programming|[Reading] Handles are the better pointers|https://floooh.github.io/2018/06/17/handles-vs-pointers.html
 Programming|[Reading] Notes on structured concurrency, or: Go statement considered harmful|https://vorpus.org/blog/notes-on-structured-concurrency-or-go-statement-considered-harmful
 Programming|[Reading] Papers We Love: Papers from the computer science community to read and discuss|https://github.com/papers-we-love/papers-we-love
+Programming|[Reading] Podman vs. Docker: Containerization Tools Comparison|https://spacelift.io/blog/podman-vs-docker
 Programming|[Reading] Ranking Programming Languages by Energy Efficiency|https://haslab.github.io/SAFER/scp21.pdf
 Programming|[Reading] Why Reproductions are Required|https://antfu.me/posts/why-reproductions-are-required
 Programming|[Tool] ANSI Escape Codes|https://ansi.tools
@@ -377,6 +381,9 @@ Rust|[Lib] cuda-oxide: A custom rustc backend for compiling GPU kernels in pure 
 Rust|[Lib] dioxus: The Rust framework for building fullstack web, desktop and mobile apps|https://dioxuslabs.com
 Rust|[Lib] druid: A data-first Rust-native GUI design toolkit|https://github.com/linebender/druid
 Rust|[Lib] egui: An easy-to-use immediate mode GUI in Rust that runs on both web and native|https://egui.rs
+Rust|[Lib] floem: Cross-platform GUI framework|https://lap.dev/floem
+Rust|[Lib] gpui-kit: A production-ready Rust UI framework with 75+ components and primitives|https://gpui-kit.com
+Rust|[Lib] gpui: A fast, hybrid immediate and retained mode, GPU-accelerated UI framework|https://gpui.rs
 Rust|[Lib] iced: A cross-platform GUI library for Rust focused on simplicity and type-safety|https://iced.rs
 Rust|[Lib] leptos: A cutting-edge Rust framework for the modern web|https://dioxuslabs.com
 Rust|[Lib] lib.rs: A catalog of programs and libraries written in the Rust programming language|https://lib.rs
@@ -384,6 +391,7 @@ Rust|[Lib] miniserve: A CLI tool to serve files and dirs over HTTP|https://githu
 Rust|[Lib] oxichrome: Write type-safe browser extensions with proc macros and Leptos entirely in Rust|https://oxichrome.dev
 Rust|[Lib] polars: A blazingly fast DataFrame library for manipulating structured data|https://docs.pola.rs
 Rust|[Lib] polars: Extremely fast Query Engine for DataFrames|https://pola.rs
+Rust|[Lib] ratatui: A library for building fast, lightweight, and rich terminal user interfaces|https://ratatui.rs
 Rust|[Lib] rocket: An async web framework for Rust with a focus on usability, security, extensibility, and speed|https://github.com/rwf2/Rocket/tree/v0.5.2
 Rust|[Lib] servo: A web browser rendering engine written in Rust|https://servo.org
 Rust|[Lib] tauri: Create small, fast, secure, cross-platform applications|https://tauri.app
@@ -506,7 +514,6 @@ Web|[Reading] Component testing|https://storybook.js.org/blog/component-testing
 Web|[Reading] Debugging WebSocket Hibernation with Cloudflare Durable Objects (and What I Learned)|https://thomasgauvin.com/writing/how-cloudflare-durable-objects-websocket-hibernation-works
 Web|[Reading] How to useMemo and useCallback: you can remove most of them|https://developerway.com/posts/how-to-use-memo-use-callback
 Web|[Reading] How Web Works|https://github.com/vasanthk/how-web-works
-Web|[Reading] Podman vs. Docker: Containerization Tools Comparison|https://spacelift.io/blog/podman-vs-docker
 Web|[Reading] pretext under the hood|https://tools.simonwillison.net/pretext-explainer
 Web|[Reading] Why you should test with user-event|https://ph-fritsche.github.io/blog/post/why-userevent
 Web|[Tool] Bombardier: Fast cross-platform HTTP benchmarking tool written in Go|https://github.com/codesenberg/bombardier
@@ -514,15 +521,15 @@ Web|[Tool] Hoppscotch: Open-Source API Development Ecosystem|https://hoppscotch.
 Writing|[Diagram] D2: Declarative Diagramming|https://d2lang.com
 Writing|[Diagram] markmap: Visualize your Markdown with mindmaps|https://markmap.js.org
 Writing|[Digaram] Diagon: Interactive ASCII art diagram generators|https://github.com/ArthurSonzogni/Diagon
-Writing|[Docs] Cryogen: Static sites generated with Clojure|https://cryogenweb.org
-Writing|[Docs] Docusaurus: Build optimized websites quickly, focus on your content|https://docusaurus.io
-Writing|[Docs] Eleventy: A simpler static site generator|https://11ty.dev
-Writing|[Docs] Fumadocs: The beautiful & flexible React.js docs framework|https://fumadocs.dev
-Writing|[Docs] Hugo: The world's fastest framework for building websites|https://gohugo.io
-Writing|[Docs] Island.js: Vite & MDX powered static site generator based on islands architecture|https://islandjs.dev
-Writing|[Docs] Starlight: Everything you need to build a stellar documentation website|https://starlight.astro.build
-Writing|[Docs] VitePress: Markdown to Beautiful Docs in Minutes|https://vitepress.dev
-Writing|[Docs] Zine: Fast, Scalable, and Flexible Static Site Generator|https://zine-ssg.io
+Writing|[Docs] cryogen: Static sites generated with Clojure|https://cryogenweb.org
+Writing|[Docs] docusaurus: Build optimized websites quickly, focus on your content|https://docusaurus.io
+Writing|[Docs] eleventy: A simpler static site generator|https://11ty.dev
+Writing|[Docs] fumadocs: The beautiful & flexible React.js docs framework|https://fumadocs.dev
+Writing|[Docs] hugo: The world's fastest framework for building websites|https://gohugo.io
+Writing|[Docs] island.js: Vite & MDX powered static site generator based on islands architecture|https://islandjs.dev
+Writing|[Docs] starlight: Everything you need to build a stellar documentation website|https://starlight.astro.build
+Writing|[Docs] vitepress: Markdown to Beautiful Docs in Minutes|https://vitepress.dev
+Writing|[Docs] zine: Fast, Scalable, and Flexible Static Site Generator|https://zine-ssg.io
 Writing|[Guide] Google developer documentation style guide|https://developers.google.com/style
 Writing|[Guide] Microsoft Writing Style Guide|https://learn.microsoft.com/en-us/style-guide
 Writing|[Slide] presenterm: A markdown terminal slideshow tool|https://mfontanini.github.io/presenterm
