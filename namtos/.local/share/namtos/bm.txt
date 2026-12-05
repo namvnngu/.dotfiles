@@ -173,6 +173,7 @@ Game Development|[Lib] raylib: a simple and easy-to-use library to enjoy videoga
 Game Development|[Lib] sdl: A cross-platform development library designed to provide low level access to audio, keyboard, mouse, joystick, and graphics hardware via OpenGL and Direct3D|https://libsdl.org
 Game Development|[Lib] sfml: SFML provides a simple interface to the various components of your PC, to ease the development of games and multimedia applications|https://sfml-dev.org
 Game Development|[Study] An experimental Minecraft Server in Clojure|https://github.com/Nozistance/collider
+Game Development|[Study] An experimental real-time 3D game engine in Clojure|https://github.com/jared-cone/cljgame
 Game Development|[Tool] A list of Game Development resources to make magic happen|https://github.com/ellisonleao/magictools
 Git|[Guide] Scoped Commits: A commit format focused on what matters|https://scopedcommits.com
 Git|[Learning] Pro Git|https://git-scm.com/book
@@ -182,6 +183,9 @@ Git|[Reading] Git rebase --onto an overview|https://womanonrails.com/git-rebase-
 Git|[Reading] How do I fetch all Git branches?|https://stackoverflow.com/a/10312587
 Git|[Reading] Stop Using Conventional Commits|https://sumnerevans.com/posts/software-engineering/stop-using-conventional-commits
 Git|[Snippet] Script to remove a range of commits from all branches in a given remote|https://gist.github.com/pfrenssen/1010a92ffa3e2abfdaec
+Git|[Tool] cgit: A hyperfast web frontend for git repositories|https://git.zx2c4.com/cgit
+Git|[Tool] forgejo: A self-hosted lightweight software forge|https://forgejo.org
+Git|[Tool] gogs: The painless way to host your own Git service|https://gogs.io
 Gleam|[Lib] lustre: Create HTML templates, single page applications, Web Components, and real-time server components|https://lustre.hexdocs.pm
 Go|[Fun] Pure Go minimal Doom implementation|https://github.com/AndreRenaud/Gore
 Go|[Learning] 100 Go Mistakes and How to Avoid Them|https://100go.co
@@ -223,6 +227,8 @@ Graphics|[Learning] TinyKABOOM: KABOOM! in 180 lines of bare C++|https://github.
 Graphics|[Learning] TinyRayCaster: Old-school FPS in a weekend in 486 lines of C++|https://github.com/ssloy/tinyraycaster
 Graphics|[Learning] TinyRayTracer: Understandable RayTracing in 256 lines of bare C++|https://github.com/ssloy/tinyraytracer
 Graphics|[Learning] TinyRenderer: Software rendering in 500 lines of bare C++|https://haqr.eu/tinyrenderer
+Graphics|[Lib] processing: A flexible software sketchbook|https://processing.org
+Graphics|[Lib] quil: A library for creating interactive drawings and animations|http://quil.info
 Graphics|[Lib] typegpu: A modular and open-ended toolkit for WebGPU|https://docs.swmansion.com/TypeGPU
 Graphics|[Platform] Shadertoy|https://shadertoy.com
 Graphics|[Tool] Blender: A free and open-source 3D computer graphics software|https://blender.org
