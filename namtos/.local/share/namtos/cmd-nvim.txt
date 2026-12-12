@@ -1,5 +1,8 @@
 nvim install a plugin given a URL: git clone --depth=1 <url> "$HOME/.local/share/nvim/site/pack/plugins/start/$(basename <url>)"
 nvim install plugins given a file of plugin URLs: xargs -n1 -P8 -I{} sh -c 'git clone --depth=1 {} "$HOME/.local/share/nvim/site/pack/plugins/start/$(basename {})"' < <file-path>
+nvim start up with only default configs: nvim --clean
+nvim start up with timing and sourcing messages written to a file: nvim --startuptime <filename>
+nvim start up without no configs at all: nvim -u NONE
 nvim uninstall a plugin: rm -rf $(find "$HOME/.local/share/nvim/site/pack/plugins/start" -mindepth 1 -maxdepth 1 -type d | fzf)
 nvim unsintall all plugins: rm -rf "$HOME/.local/share/nvim/site"
 nvim update plugins: rm -rf ~/.cache/nvim ~/.local/share/nvim ~/.local/state/nvim ~/.config/nvim/nvim-pack-lock.json && nvim

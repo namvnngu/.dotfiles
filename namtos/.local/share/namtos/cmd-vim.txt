@@ -1,4 +1,7 @@
 vim install a plugin given a URL: git clone --depth=1 <url> "$HOME/.vim/pack/plugins/start/$(basename <url>)"
 vim install plugins given a file of plugin URLs: xargs -n1 -P8 -I{} sh -c 'git clone --depth=1 {} "$HOME/.vim/pack/plugins/start/$(basename {})"' < <file-path>
+vim start up with only default configs: vim --clean
+vim start up with timing and sourcing messages written to a file: vim --startuptime <filename>
+vim start up without no configs at all: vim -u NONE
 vim uninstall a plugin: rm -rf $(find "$HOME/.vim/pack/plugins/start" -mindepth 1 -maxdepth 1 -type d | fzf)
 vim unsintall all plugins: rm -rf "$HOME/.vim/pack/"
