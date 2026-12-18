@@ -8,7 +8,7 @@ vim.api.nvim_create_autocmd({ "VimResized" }, {
 vim.api.nvim_create_autocmd({ "TextYankPost" }, {
     group = vim.api.nvim_create_augroup("nn_highlight_yank", { clear = true }),
     callback = function()
-        vim.highlight.on_yank()
+        vim.hl.hl_op()
     end,
 })
 
