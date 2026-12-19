@@ -5,8 +5,8 @@ AI|[Tool] llamafile: Distribute and run LLMs with a single file|https://github.c
 AI|[Tool] lmstudio: The agent for your computer|https://lmstudio.ai
 AI|[Tool] ollama: The most popular way to build with open models|https://ollama.com
 AI|[Tool] Your AI-Free Content Deserves a Badge|https://notbyai.fyi
-Assembly|flat assembler: An assembler for x86 architecture processors|https://flatassembler.net
-Assembly|NASM: An assembler for the x86 CPU architecture portable to nearly every modern platform|https://nasm.us
+Assembly|[Tool] flat: An assembler for x86 architecture processors|https://flatassembler.net
+Assembly|[Tool] nasm: An assembler for the x86 CPU architecture portable to nearly every modern platform|https://nasm.us
 Audio|[Tool] Ambiphone: Ambient music + sounds for work, study and relaxation|https://ambiph.one
 Audio|[Tool] Audacity: A free and open-source digital audio editor and recording application software|https://audacityteam.org
 Audio|[Tool] Bosca Ceoil Blue: A simple and beginner-friendly app for making music|https://yurisizov.itch.io/boscaceoil-blue
@@ -33,11 +33,13 @@ C++|[Reading] ISO C++ Blog|https://isocpp.org/blog
 C++|[Reading] Simplify C++: Write clean and maintainable C++|https://arne-mertz.de
 C++|[Reading] Understanding Smart Pointers in C++|https://thecodinggopher.substack.com/p/understanding-smart-pointers-in-c
 C++|[Tool] Coliru: C++ online compiler|https://coliru.stacked-crooked.com
+Clojure|[Docs] CLJ Easy: Clojure made easy|https://github.com/clj-easy
 Clojure|[Docs] ClojureStar: Discover, compare and try out dialects from the Clojure family of languages|https://clojure.cc
 Clojure|[Docs] Dewey: Index of Clojure libraries available on GitHub|https://github.com/phronmophobic/dewey
+Clojure|[Docs] Seqfind: A Clojure(Script) code explorer|https://seqfind.com
 Clojure|[Docs] The Clojure Toolbox: A categorised directory of libraries and tools|https://www.clojure-toolbox.com
+Clojure|[Learning] Clojure Documentation: A community-driven documentation site for Clojure|https://clojure-doc.org
 Clojure|[Learning] Clojure for the Brave and True|https://braveclojure.com/clojure-for-the-brave-and-true
-Clojure|[Learning] Clojure-doc: A community-driven documentation site for Clojure|https://clojure-doc.org
 Clojure|[Learning] Elements of Clojure|https://elementsofclojure.com
 Clojure|[Learning] Practicalli: Online books, articles and live coding videos for software engineering, with a focus on Clojure|https://practical.li
 Clojure|[Learning] Transcripts of Clojure-related talks|https://github.com/matthiasn/talk-transcripts
@@ -310,11 +312,6 @@ Programmer|Dmitry V. Sokolov|https://github.com/ssloy
 Programmer|Fabrice Bellard|https://bellard.org
 Programmer|Matt Godbolt|https://xania.org
 Programmer|Russ Cox|https://swtch.com/~rsc
-Programming|[Book] Build Your Own X From Scratch Books|https://build-your-own.org
-Programming|[Book] Crafting Interpreters|https://craftinginterpreters.com
-Programming|[Book] Freely available programming books|https://ebookfoundation.github.io/free-programming-books
-Programming|[Book] Structure and Interpretation of Computer Programs|https://mitp-content-server.mit.edu/books/content/sectbyfn/books_pres_0/6515/sicp.zip/index.html
-Programming|[Book] The Architecture of Open Source Applications|https://aosabook.org
 Programming|[Guide] Command Line Interface Guidelines|https://clig.dev
 Programming|[Language] Amber: A programming language compiled into Bash Script|https://docs.amber-lang.com
 Programming|[Language] C3: The Ergonomic, Safe and Familiar Evolution of C|https://c3-lang.org
@@ -327,14 +324,19 @@ Programming|[Language] ReScript: A strongly typed language that compiles to clea
 Programming|[Learning] 0DE5|https://0de5.net
 Programming|[Learning] 30 seconds of code: Coding articles to level up your development skills|https://30secondsofcode.org
 Programming|[Learning] Beej's Guides|https://beej.us/guide
+Programming|[Learning] Build Your Own X From Scratch Books|https://build-your-own.org
 Programming|[Learning] Build your own X|https://github.com/codecrafters-io/build-your-own-x
 Programming|[Learning] Challenging projects every programmer should try|https://austinhenley.com/blog/challengingprojects.html
+Programming|[Learning] Crafting Interpreters|https://craftinginterpreters.com
 Programming|[Learning] Cursed fire or #define black magic|https://haqr.eu/strange/cursed-fire
 Programming|[Learning] Devhints: Rico's cheatsheets|https://devhints.io
+Programming|[Learning] Freely available programming books|https://ebookfoundation.github.io/free-programming-books
 Programming|[Learning] Functional options for friendly APIs|https://dave.cheney.net/2014/10/17/functional-options-for-friendly-apis
 Programming|[Learning] Project Based Learning|https://github.com/practical-tutorials/project-based-learning
 Programming|[Learning] Rosetta Code: A programming chrestomathy site|https://rosettacode.org
 Programming|[Learning] Software Patterns Lexicon: Design Patterns, Architectures & Idioms|https://softwarepatternslexicon.com
+Programming|[Learning] Structure and Interpretation of Computer Programs|https://mitp-content-server.mit.edu/books/content/sectbyfn/books_pres_0/6515/sicp.zip/index.html
+Programming|[Learning] The Architecture of Open Source Applications|https://aosabook.org
 Programming|[Learning] The Banana Tossing Project|https://haqr.eu/banana
 Programming|[Learning] TinyCompiler: A compiler in a week-end|https://haqr.eu/tinycompiler
 Programming|[Learning] TinyFloat: The most unoptimized soft float library on the net|https://haqr.eu/tinyfloat
@@ -364,8 +366,8 @@ Programming|[Tool] prefix.dev: Building blazing fast software package management
 Programming|[Tool] Vim: A highly configurable text editor built to make creating and changing any kind of text very efficient|https://www.vim.org
 Programming|[Tool] Wandbox: A multi-language online compiler|https://wandbox.org
 Programming|[Tool] Zstandard: Fast real-time compression algorithm|https://facebook.github.io/zstd
-Prolog|[Book] Programming in Prolog: Using The Iso Standard|https://amazon.com.au/dp/3540006788
-Prolog|[Book] Sterling: The Art Of Prolog Advanced Programming Techniques|https://amazon.com.au/dp/0262192500
+Prolog|[Learning] Programming in Prolog: Using The Iso Standard|https://amazon.com.au/dp/3540006788
+Prolog|[Learning] Sterling: The Art Of Prolog Advanced Programming Techniques|https://amazon.com.au/dp/0262192500
 Prolog|[Learning] The Power of Prolog|https://metalevel.at/prolog
 Research|How to Read an Academic Article|https://organizationsandmarkets.com/2010/08/31/how-to-read-an-academic-article
 Reverse Engineering|[Tool] Ghidra: A software reverse engineering (SRE) framework created and maintained by the National Security Agency Research Directorate|https://github.com/NationalSecurityAgency/ghidra
@@ -418,8 +420,8 @@ System Design|Polylith|https://polylith.gitbook.io/polylith
 System Design|The Laws of Software Evolution|https://swizec.com/blog/the-laws-of-software-evolution
 System Design|The System Design Primer|https://github.com/donnemartin/system-design-primer
 System Design|Why utils are bad, an example|https://swizec.com/blog/why-utils-are-bad-an-example
-System Programming|[Book] Operating Systems: Three Easy Pieces|http://ostep.org
 System Programming|[Learning] CS 341: System Programming|https://cs341.cs.illinois.edu/coursebook
+System Programming|[Learning] Operating Systems: Three Easy Pieces|http://ostep.org
 System Programming|[Learning] Projects for an undergraduate OS course|https://github.com/remzi-arpacidusseau/ostep-projects
 System Programming|[Learning] Writing an OS in Rust|https://os.phil-opp.com
 System Programming|[Reading] Putting the "You" in CPU|https://cpu.land
