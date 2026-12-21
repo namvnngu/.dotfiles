@@ -17,6 +17,7 @@
 "hyperfine" = "latest"
 "java" = "latest"
 "jq" = "latest"
+"leiningen" = "latest"
 "lua-language-server" = "latest"
 "mole" = "latest"
 "namvnngu/mise-cljfmt" = "latest"
