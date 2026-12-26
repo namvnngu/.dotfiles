@@ -1,24 +1,23 @@
 AI|[Reading] The Bitter Lesson|http://incompleteideas.net/IncIdeas/BitterLesson.html
-AI|[Tool] Detect AI-generated images|https://sightengine.com/detect-ai-generated-images
 AI|[Tool] llama.cpp: LLM inference in C/C++|https://github.com/ggml-org/llama.cpp
 AI|[Tool] llamafile: Distribute and run LLMs with a single file|https://github.com/mozilla-ai/llamafile
 AI|[Tool] lmstudio: The agent for your computer|https://lmstudio.ai
+AI|[Tool] notbyai: Your AI-Free Content Deserves a Badge|https://notbyai.fyi
 AI|[Tool] ollama: The most popular way to build with open models|https://ollama.com
-AI|[Tool] Your AI-Free Content Deserves a Badge|https://notbyai.fyi
 Assembly|[Tool] flat: An assembler for x86 architecture processors|https://flatassembler.net
 Assembly|[Tool] nasm: An assembler for the x86 CPU architecture portable to nearly every modern platform|https://nasm.us
-Audio|[Tool] Ambiphone: Ambient music + sounds for work, study and relaxation|https://ambiph.one
-Audio|[Tool] Audacity: A free and open-source digital audio editor and recording application software|https://audacityteam.org
-Audio|[Tool] Bosca Ceoil Blue: A simple and beginner-friendly app for making music|https://yurisizov.itch.io/boscaceoil-blue
+Audio|[Tool] ambiphone: Ambient music + sounds for work, study and relaxation|https://ambiph.one
+Audio|[Tool] audacity: A free and open-source digital audio editor and recording application software|https://audacityteam.org
+Audio|[Tool] boscaceoil-blue: A simple and beginner-friendly app for making music|https://yurisizov.itch.io/boscaceoil-blue
 Audio|[Tool] strudel: Web-based environment for live coding algorithmic patterns, incorporating a faithful port of TidalCycles to JavaScript|https://strudel.cc
-Audio|[Tool] Wavacity: A port of the Audacity audio editor to the web browser|https://wavacity.com
+Audio|[Tool] wavacity: A port of the Audacity audio editor to the web browser|https://wavacity.com
 Australia|Aussiecitizenshiptest.com|https://aussiecitizenshiptest.com
 Australia|Certified copies of original documents|https://justice.vic.gov.au/certifiedcopies
 Australia|Weather in Melbourne|https://australia.com/en/facts-and-planning/weather-in-australia/melbourne-weather
 Bash|[Guide] YSAP's Bash Style Guide|https://style.ysap.sh
 Bash|[Learning] BashGuide|https://mywiki.wooledge.org
-Bash|[Tool] Bash Boilerplate|https://github.com/xwmx/bash-boilerplate
-Bash|[Tool] Bats: A TAP-compliant testing framework for Bash 3.2 or above|https://bats-core.readthedocs.io
+Bash|[Tool] bash-boilerplate: A collection of Bash scripts for creating safe and useful command line programs|https://github.com/xwmx/bash-boilerplate
+Bash|[Tool] bats: A TAP-compliant testing framework for Bash 3.2 or above|https://bats-core.readthedocs.io
 Biomedicine|National Center for Biotechnology Information|https://ncbi.nlm.nih.gov
 Biomedicine|PubMed Central|https://pmc.ncbi.nlm.nih.gov
 Biomedicine|PubMed|https://pubmed.ncbi.nlm.nih.gov
@@ -32,7 +31,7 @@ C++|[Reading] C++ Stories|https://cppstories.com
 C++|[Reading] ISO C++ Blog|https://isocpp.org/blog
 C++|[Reading] Simplify C++: Write clean and maintainable C++|https://arne-mertz.de
 C++|[Reading] Understanding Smart Pointers in C++|https://thecodinggopher.substack.com/p/understanding-smart-pointers-in-c
-C++|[Tool] Coliru: C++ online compiler|https://coliru.stacked-crooked.com
+C++|[Tool] coliru: C++ online compiler|https://coliru.stacked-crooked.com
 Clojure|[Docs] CLJ Easy: Clojure made easy|https://github.com/clj-easy
 Clojure|[Docs] ClojureStar: Discover, compare and try out dialects from the Clojure family of languages|https://clojure.cc
 Clojure|[Docs] Dewey: Index of Clojure libraries available on GitHub|https://github.com/phronmophobic/dewey
@@ -67,8 +66,9 @@ Clojure|[Lib] rj9a: An enhanced version of jetty adapter for ring|https://github
 Clojure|[Tool] figwheel: Build your ClojureScript code, and hot load it as you are coding|https://figwheel.org
 Clojure|[Tool] shadow-cljs: Compile your ClojureScript code with a focus on simplicity and ease of use|https://github.com/thheller/shadow-cljs
 Common Lisp|[Lib] barium: An X Window System toolkit for Common|https://tomscii.sig7.se/barium
-Common Lisp|[Tool] Coalton: An efficient, statically typed functional programming language that supercharges Common Lisp|https://coalton-lang.github.io
-Common Lisp|[Tool] ICL: Interactive Common Lisp, An Enhanced REPL|https://github.com/atgreen/icl
+Common Lisp|[Tool] coalton: An efficient, statically typed functional programming language that supercharges Common Lisp|https://coalton-lang.github.io
+Common Lisp|[Tool] ecl: Embeddable Common-Lisp|https://ecl.common-lisp.dev
+Common Lisp|[Tool] icl: Interactive Common Lisp, An Enhanced REPL|https://github.com/atgreen/icl
 CSS|[Learning] Every Layout|https://every-layout.dev
 CSS|[Learning] The Height Enigma|https://joshwcomeau.com/css/height-enigma
 CSS|[Reading] CSS Wrapped 2025|https://chrome.dev/css-wrapped-2025
@@ -102,8 +102,8 @@ C|[Reading] One year of C|https://floooh.github.io/2018/06/02/one-year-of-c
 C|[Reading] The C programming language|https://c-language.org
 C|[Tool] clib: A package manager for the C programming language|https://github.com/clibs/clib
 C|[Tool] gf: A GDB Frontend|https://github.com/nakst/gf
-C|[Tool] Spack: A flexible package manager that supports multiple versions, configurations, platforms, and compilers|https://spack.io
-Data Science|[Tool] VisiData: A terminal interface for exploring and arranging tabular data|https://visidata.org
+C|[Tool] spack: A flexible package manager that supports multiple versions, configurations, platforms, and compilers|https://spack.io
+Data Science|[Tool] visidata: A terminal interface for exploring and arranging tabular data|https://visidata.org
 Data Structure and Algorithm|[Algorithm] A Beginner's Journey into the World of Algorithms|https://artofcode.org/algorithms-101
 Data Structure and Algorithm|[Algorithm] Even–odd rule|https://en.wikipedia.org/wiki/Even-odd_rule
 Data Structure and Algorithm|[Algorithm] Floyd's Cycle detection algorithm|https://cs.stackexchange.com/a/45540
@@ -128,8 +128,9 @@ Data Structure and Algorithm|[Problems] Project Euler|https://projecteuler.net
 Database|[Learning] Let's Build a Simple Database|https://cstack.github.io/db_tutorial
 Database|[Lib] honker: Durable queues, streams, pub/sub, and time-trigger scheduling — inside your SQLite file|https://honker.dev
 Database|[Lib] pocketbase: Open Source realtime backend in 1 file|https://pocketbase.io
-Embedded|[Tool] Wokwi: World's most advanced ESP32 simulator|https://wokwi.com
+Embedded|[Tool] wokwi: World's most advanced ESP32 simulator|https://wokwi.com
 English|"only a few" vs. "(very) few"|https://ell.stackexchange.com/questions/280182/only-a-few-vs-very-few
+English|"Which" vs. "That": When to Use Each|https://grammarly.com/blog/grammar/which-vs-that
 English|Cambridge Dictionary|https://dictionary.cambridge.org
 English|Come|https://dictionary.cambridge.org/grammar/british-grammar/arrive
 English|Conditionals: if - Grammar - Cambridge Dictionary|https://dictionary.cambridge.org/grammar/british-grammar/conditionals-if
@@ -147,7 +148,6 @@ English|Tra Cau|https://tracau.vn
 English|Verbs followed by '-ing' or infinitive to change meaning|https://learnenglish.britishcouncil.org/grammar/b1-b2-grammar/verbs-followed-ing-or-infinitive-change-meaning
 English|Verbs in time clauses and 'if' clauses|https://learnenglish.britishcouncil.org/grammar/english-grammar-reference/verbs-time-clauses-if-clauses
 English|Why is it "arrived in" and not "arrived to" or "arrived at" in the following sentence?|https://ell.stackexchange.com/a/168170
-English|“Which” vs. “That”: When to Use Each|https://grammarly.com/blog/grammar/which-vs-that
 Finance|Contracts for difference (CFDs)|https://moneysmart.gov.au/investment-warnings/contracts-for-difference-cfds
 Finance|Debit cards vs eftpos: what's the difference?|https://mobiletransaction.org/au/debit-cards-vs-eftpos
 Finance|First home super saver scheme|https://ato.gov.au/individuals-and-families/super-for-individuals-and-families/super/withdrawing-and-using-your-super/early-access-to-super/first-home-super-saver-scheme
@@ -177,7 +177,7 @@ Game Development|[Lib] sdl: A cross-platform development library designed to pro
 Game Development|[Lib] sfml: SFML provides a simple interface to the various components of your PC, to ease the development of games and multimedia applications|https://sfml-dev.org
 Game Development|[Study] An experimental Minecraft Server in Clojure|https://github.com/Nozistance/collider
 Game Development|[Study] An experimental real-time 3D game engine in Clojure|https://github.com/jared-cone/cljgame
-Game Development|[Tool] A list of Game Development resources to make magic happen|https://github.com/ellisonleao/magictools
+Game Development|[Tool] magictools: A list of Game Development resources to make magic happen|https://github.com/ellisonleao/magictools
 Git|[Guide] Scoped Commits: A commit format focused on what matters|https://scopedcommits.com
 Git|[Learning] Pro Git|https://git-scm.com/book
 Git|[Reading] Bring your monorepo down to size with sparse-checkout|https://github.blog/open-source/git/bring-your-monorepo-down-to-size-with-sparse-checkout
@@ -234,14 +234,14 @@ Graphics|[Lib] processing: A flexible software sketchbook|https://processing.org
 Graphics|[Lib] quil: A library for creating interactive drawings and animations|http://quil.info
 Graphics|[Lib] typegpu: A modular and open-ended toolkit for WebGPU|https://docs.swmansion.com/TypeGPU
 Graphics|[Platform] Shadertoy|https://shadertoy.com
-Graphics|[Tool] Blender: A free and open-source 3D computer graphics software|https://blender.org
-Graphics|[Tool] GIMP: A free and open-source image editor|https://gimp.org
-Graphics|[Tool] Inkscape: A free and open-source software vector graphics editor|https://inkscape.org
-Graphics|[Tool] Krita: A professional FREE and open source painting program|https://krita.org
-Graphics|[Tool] MagicaVoxel: A free lightweight GPU-based voxel art editor and interactive path tracing renderer|https://ephtracy.github.io
-Graphics|[Tool] RawTherapee: A free, cross-platform raw image processing program|https://rawtherapee.com
-Graphics|[Tool] Synfig: A free and open-source vector-based 2D animation software|https://synfig.org
-Graphics|[Tool] The Book of Shaders Editor|http://editor.thebookofshaders.com
+Graphics|[Tool] blender: A free and open-source 3D computer graphics software|https://blender.org
+Graphics|[Tool] editor.thebookofshaders: The Book of Shaders Editor|http://editor.thebookofshaders.com
+Graphics|[Tool] gimp: A free and open-source image editor|https://gimp.org
+Graphics|[Tool] inkscape: A free and open-source software vector graphics editor|https://inkscape.org
+Graphics|[Tool] krita: A professional FREE and open source painting program|https://krita.org
+Graphics|[Tool] magicavoxel: A free lightweight GPU-based voxel art editor and interactive path tracing renderer|https://ephtracy.github.io
+Graphics|[Tool] rawtherapee: A free, cross-platform raw image processing program|https://rawtherapee.com
+Graphics|[Tool] synfig: A free and open-source vector-based 2D animation software|https://synfig.org
 Haskell|[Lib] brick: A declarative Unix terminal UI library|https://github.com/jtdaugherty/brick
 Health|Australian PFAS Chemicals Map|https://pfas.australianmap.net
 Health|Eczema|https://my.clevelandclinic.org/health/diseases/9998-eczema
@@ -295,7 +295,7 @@ Library|Wikibooks|https://wikibooks.org
 Lua|[Docs] [C/C++] A Lua C API Cheat Sheet|https://codingwiththomas.com/blog/a-lua-c-api-cheat-sheet
 Lua|[Docs] Lua C Manual Pages|https://ligurio.github.io/lua-c-manual-pages
 Lua|[Learning] Lua - C Integration|https://eezytutorials.com/lua/lua-c-integration.php
-Lua|[Tool] Lux: A package manager for Lua|https://lux.lumen-labs.org
+Lua|[Tool] lux: A package manager for Lua|https://lux.lumen-labs.org
 Miscellaneous|[Shopping] Moonpig Gift Shop|https://moonpig.com
 Miscellaneous|[Utility] Useful Links|https://start.me/p/L1rEYQ/osint4all
 Mobile Development|[Learning] How to Implement iOS Deep Linking Using Universal Links: Step-by-Step Deep Dive Guide - 2025|https://medium.com/@sonerkaraevli/how-to-implement-ios-deep-linking-using-universal-links-step-by-step-deep-dive-guide-2024-fe3882b3017c
@@ -306,8 +306,8 @@ Network|[Learning] HTTP Made Really Easy|https://jmarshall.com/easy/http
 Network|[Tool] aria2: A lightweight multi-protocol & multi-source command-line download utility|https://aria2.github.io
 OCaml|[Lib] erratique.ch/software: Daniel Bünzli's Software|https://erratique.ch/software
 OCaml|[Lib] ocsigen: A complete framework for developing Web and mobile apps using cutting edge techniques|https://ocsigen.org
-Photography|[Tool] Photons to Photos: Your trusted source for independent sensor data|https://photonstophotos.net
-Photography|[Tool] TinEye: Reverse Image Search|https://tineye.com
+Photography|[Tool] photons-to-photos: Your trusted source for independent sensor data|https://photonstophotos.net
+Photography|[Tool] tineye: Reverse Image Search|https://tineye.com
 Programmer|Dmitry V. Sokolov|https://github.com/ssloy
 Programmer|Fabrice Bellard|https://bellard.org
 Programmer|Matt Godbolt|https://xania.org
@@ -345,33 +345,36 @@ Programming|[Reading] Github Ranking: A list of the most github stars and forks 
 Programming|[Reading] Handles are the better pointers|https://floooh.github.io/2018/06/17/handles-vs-pointers.html
 Programming|[Reading] Notes on structured concurrency, or: Go statement considered harmful|https://vorpus.org/blog/notes-on-structured-concurrency-or-go-statement-considered-harmful
 Programming|[Reading] Papers We Love: Papers from the computer science community to read and discuss|https://github.com/papers-we-love/papers-we-love
+Programming|[Reading] Parse, don't validate|https://lexi-lambda.github.io/blog/2019/11/05/parse-don-t-validate
 Programming|[Reading] Podman vs. Docker: Containerization Tools Comparison|https://spacelift.io/blog/podman-vs-docker
 Programming|[Reading] Ranking Programming Languages by Energy Efficiency|https://haslab.github.io/SAFER/scp21.pdf
 Programming|[Reading] Why Reproductions are Required|https://antfu.me/posts/why-reproductions-are-required
-Programming|[Tool] ANSI Escape Codes|https://ansi.tools
-Programming|[Tool] Codapi: A lightweight sandbox server for interactive documentation and learning|https://codapi.org
-Programming|[Tool] Compiler Explorer: An interactive online compiler which shows the assembly output|https://godbolt.org
-Programming|[Tool] Crontab Guru: Cron Schedule Expression Generator|https://crontab.guru
-Programming|[Tool] Emacs: An extensible, customizable, free/libre text editor — and more|https://gnu.org/software/emacs
-Programming|[Tool] Flow Control: A programmer's text editor|https://flow-control.dev
-Programming|[Tool] Fresh: A terminal text editor you can just use|https://sinelaw.github.io/fresh
-Programming|[Tool] Globster|https://globster.xyz
-Programming|[Tool] Helix: A post-modern text editor|https://helix-editor.com
+Programming|[Tool] ansi.tools: ANSI Escape Codes|https://ansi.tools
+Programming|[Tool] codapi: A lightweight sandbox server for interactive documentation and learning|https://codapi.org
+Programming|[Tool] compiler explorer: An interactive online compiler which shows the assembly output|https://godbolt.org
+Programming|[Tool] crontab guru: Cron Schedule Expression Generator|https://crontab.guru
+Programming|[Tool] emacs: An extensible, customizable, free/libre text editor — and more|https://gnu.org/software/emacs
+Programming|[Tool] flow: A programmer's text editor|https://flow-control.dev
+Programming|[Tool] fresh: A terminal text editor you can just use|https://sinelaw.github.io/fresh
+Programming|[Tool] globster|https://globster.xyz
+Programming|[Tool] helix: A post-modern text editor|https://helix-editor.com
 Programming|[Tool] in-1: Instant dev tools for your current shell|https://in-1.cc
-Programming|[Tool] Micro: A modern and intuitive terminal-based text editor|https://micro-editor.github.io
+Programming|[Tool] janet: A good system scripting language, or a language to embed in other programs|https://janet-lang.org
+Programming|[Tool] micro: A modern and intuitive terminal-based text editor|https://micro-editor.github.io
 Programming|[Tool] mise: dev tools, env vars, task runner|https://mise.en.dev
-Programming|[Tool] Neovim: A hyperextensible Vim-based text editor|https://neovim.io
+Programming|[Tool] neovim: A hyperextensible Vim-based text editor|https://neovim.io
+Programming|[Tool] nono: Kernel-enforced sandboxing with zero setup and zero latency|https://nono.sh
 Programming|[Tool] paste: A no-datastore, client-side paste service|https://topaz.github.io/paste
 Programming|[Tool] prefix.dev: Building blazing fast software package management software|https://prefix.dev
-Programming|[Tool] Vim: A highly configurable text editor built to make creating and changing any kind of text very efficient|https://www.vim.org
-Programming|[Tool] Wandbox: A multi-language online compiler|https://wandbox.org
-Programming|[Tool] Zstandard: Fast real-time compression algorithm|https://facebook.github.io/zstd
+Programming|[Tool] vim: A highly configurable text editor built to make creating and changing any kind of text very efficient|https://www.vim.org
+Programming|[Tool] wandbox: A multi-language online compiler|https://wandbox.org
+Programming|[Tool] zstandard: Fast real-time compression algorithm|https://meta.github.io/zstd
 Prolog|[Learning] Programming in Prolog: Using The Iso Standard|https://amazon.com.au/dp/3540006788
 Prolog|[Learning] Sterling: The Art Of Prolog Advanced Programming Techniques|https://amazon.com.au/dp/0262192500
 Prolog|[Learning] The Power of Prolog|https://metalevel.at/prolog
 Research|How to Read an Academic Article|https://organizationsandmarkets.com/2010/08/31/how-to-read-an-academic-article
-Reverse Engineering|[Tool] Ghidra: A software reverse engineering (SRE) framework created and maintained by the National Security Agency Research Directorate|https://github.com/NationalSecurityAgency/ghidra
-Reverse Engineering|[Tool] ImHex: A Hex Editor, a tool to display, decode and analyze binary data to reverse engineer their format, extract information or patch values in them|https://imhex.werwolv.net
+Reverse Engineering|[Tool] ghidra: A software reverse engineering (SRE) framework created and maintained by the National Security Agency Research Directorate|https://github.com/NationalSecurityAgency/ghidra
+Reverse Engineering|[Tool] imhex: A Hex Editor, a tool to display, decode and analyze binary data to reverse engineer their format, extract information or patch values in them|https://imhex.werwolv.net
 Reverse Engineering|[Tool] radare2: A free/libre toolchain for easing several low level tasks like forensics, software reverse engineering, exploiting and debugging|https://radare.org/n/radare2.html
 Rust|[Fun] A Game Boy Emulator|https://github.com/smparsons/retroboy
 Rust|[Learning] 100 Exercises To Learn Rust|https://rust-exercises.com/100-exercises
@@ -408,8 +411,14 @@ Rust|[Lib] xilem: A high-level architecture for writing GUI apps in Rust|https:/
 Rust|[Reading] Generating 1 Million PDFs in 10 Minutes|https://ersteiger.com/posts/rendering-one-million-pdfs
 Rust|[Reading] Master hexagonal architecture in Rust|https://howtocodeit.com/articles/master-hexagonal-architecture-rust
 Rust|[Tool] bacon: A background code checker|https://dystroy.org/bacon
-Rust|[Tool] Xberg: Extract text, metadata, images, and structured data from 101 formats|https://docs.xberg.io
-Scheme|[Tool] Steel: An embeddable and extensible scheme dialect built in Rust|https://github.com/mattwparas/steel
+Rust|[Tool] xberg: Extract text, metadata, images, and structured data from 101 formats|https://docs.xberg.io
+Scheme|[Reading] Scheme language is good enough for products|https://nalaginrut.com/archives/2021/05/04/scheme%20language%20is%20good%20enough%20for%20products
+Scheme|[Tool] biwascheme: An embeddable interpreter written in JavaScript|https://biwascheme.org
+Scheme|[Tool] chibi-scheme: A very small library intended for use as an extension and scripting language in C programs|https://synthcode.com/wiki/chibi-scheme
+Scheme|[Tool] guile: An extension language platform that contains an efficient compiler and virtual machine|https://gnu.org/software/guile
+Scheme|[Tool] s7: An interpreter intended as an extension language for other applications|https://ccrma.stanford.edu/software/snd/snd/s7.html
+Scheme|[Tool] steel: An embeddable and extensible scheme dialect built in Rust|https://github.com/mattwparas/steel
+Scheme|[Tool] tinyscheme: A lightweight embedded scripting interpreter|https://tinyscheme.sourceforge.net/home.html
 Security|[Learning] Web Security Academy, PortSwigger|https://portswigger.net/web-security
 Security|[Learning] Web Security Basics|https://github.com/vasanthk/web-security-basics
 Security|[Reading] OWASP Top 10:2025|https://owasp.org/Top10/2025
@@ -427,22 +436,22 @@ System Programming|[Learning] Writing an OS in Rust|https://os.phil-opp.com
 System Programming|[Reading] Putting the "You" in CPU|https://cpu.land
 System Programming|[Reading] Unix as IDE|https://blog.sanctum.geek.nz/series/unix-as-ide
 System Programming|[Reading] What Every Programmer Should Know About Memory|https://people.freebsd.org/~lstewart/articles/cpumemory.pdf
-System Programming|[Tool] Colima: Container runtimes on macOS (and Linux) with minimal setup|https://colima.run
-System Programming|[Tool] Lima: Linux virtual machines, with a focus on running containers|https://lima-vm.io
-System Programming|[Tool] QEMU: A generic and open source machine emulator and virtualizer|https://qemu.org
+System Programming|[Tool] colima: Container runtimes on macOS (and Linux) with minimal setup|https://colima.run
+System Programming|[Tool] lima: Linux virtual machines, with a focus on running containers|https://lima-vm.io
+System Programming|[Tool] qemu: A generic and open source machine emulator and virtualizer|https://qemu.org
 Tool|AeroSpace: An i3-like tiling window manager for macOS|https://github.com/nikitabobko/AeroSpace
-Tool|AppCleaner: A small application which allows you to thoroughly uninstall unwanted apps|https://freemacsoft.net/appcleaner
-Tool|Flameshot: Powerful, yet simple to use open-source screenshot software|https://flameshot.org
-Tool|Irssi: A modular text mode chat client with IRC support built in|https://irssi.org
-Tool|KeyboardCleanTool: A super simple little tool which blocks all Keyboard and TouchBar input|https://folivora.ai/keyboardcleantool
-Tool|Maccy: Clipboard manager for macOS which does one job - keep your copy history at hand|https://maccy.app
-Tool|Muttwizard: A tool that automatically sets up a neomutt-based minimal email system|https://muttwizard.com
+Tool|appcleaner: A small application which allows you to thoroughly uninstall unwanted apps|https://freemacsoft.net/appcleaner
+Tool|flameshot: Powerful, yet simple to use open-source screenshot software|https://flameshot.org
+Tool|irssi: A modular text mode chat client with IRC support built in|https://irssi.org
+Tool|keyboardcleantool: A super simple little tool which blocks all Keyboard and TouchBar input|https://folivora.ai/keyboardcleantool
+Tool|maccy: Clipboard manager for macOS which does one job - keep your copy history at hand|https://maccy.app
+Tool|muttwizard: A tool that automatically sets up a neomutt-based minimal email system|https://muttwizard.com
 Tool|ntfy: A simple HTTP-based pub-sub notification service|https://ntfy.sh
-Tool|PlayPhrase.me: Site for cinema archaeologists|https://playphrase.me
-Tool|PureMac: Free, open-source uninstaller and cleaner for macOS|https://github.com/momenbasel/PureMac
-Tool|RustDesk: An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer|https://rustdesk.com
-Tool|Syncthing: A continuous file synchronization program|https://syncthing.net
-Tool|WeeChat: The extensible chat client|https://weechat.org
+Tool|playphrase.me: Site for cinema archaeologists|https://playphrase.me
+Tool|puremac: Free, open-source uninstaller and cleaner for macOS|https://github.com/momenbasel/PureMac
+Tool|rustdesk: An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer|https://rustdesk.com
+Tool|syncthing: A continuous file synchronization program|https://syncthing.net
+Tool|weechat: The extensible chat client|https://weechat.org
 TypeScript/JavaScript|[Learning] Jake Archibald on the web browser event loop, setTimeout, micro tasks, requestAnimationFrame, ...|https://youtu.be/cCOL7MC4Pl0
 TypeScript/JavaScript|[Learning] JavaScript Event Loop Visualized – The Ultimate Interactive Guide|https://hromium.com/javascript-visualized-event-loop
 TypeScript/JavaScript|[Learning] JavaScript Visualized - Event Loop, Web APIs, (Micro)task Queue|https://youtu.be/eiC58R16hb8
@@ -486,9 +495,9 @@ TypeScript/JavaScript|[Tool] pkgroll: Zero-config package bundler|https://github
 TypeScript/JavaScript|[Tool] tsdown: The elegant bundler for libraries powered by Rolldown|https://tsdown.dev
 TypeScript/JavaScript|[Tool] tsup: The simplest and fastest way to bundle your TypeScript libraries|https://tsup.egoist.dev
 Videography|[Learning] ffmprovisr: Making FFmpeg Easier|https://amiaopensource.github.io/ffmprovisr
-Videography|[Tool] DaVinci Resolve: The world's only solution that combines editing, color correction, visual effects, motion graphics and audio post production all in one software tool|https://blackmagicdesign.com/products/davinciresolve
-Videography|[Tool] Kdenlive: KDE Non-Linear Video Editor|https://kdenlive.org
-Videography|[Tool] Motion Canvas: A library for creating animated videos using the Canvas API|https://motioncanvas.io
+Videography|[Tool] davinci resolve: The world's only solution that combines editing, color correction, visual effects, motion graphics and audio post production all in one software tool|https://blackmagicdesign.com/products/davinciresolve
+Videography|[Tool] kdenlive: KDE Non-Linear Video Editor|https://kdenlive.org
+Videography|[Tool] motion canvas: A library for creating animated videos using the Canvas API|https://motioncanvas.io
 Vim/Neovim|[Learning] Vim Cheat Sheet|https://vim.rtorr.com
 Vim/Neovim|[Reading] Load launch.json debug configs even for JS based languages|https://reddit.com/r/neovim/s/p5tYkzKJdi
 Vim/Neovim|[Reading] Remote Neovim for Dummies|https://kraust.github.io/posts/remote-neovim-for-dummies
@@ -525,8 +534,8 @@ Web|[Reading] How to useMemo and useCallback: you can remove most of them|https:
 Web|[Reading] How Web Works|https://github.com/vasanthk/how-web-works
 Web|[Reading] pretext under the hood|https://tools.simonwillison.net/pretext-explainer
 Web|[Reading] Why you should test with user-event|https://ph-fritsche.github.io/blog/post/why-userevent
-Web|[Tool] Bombardier: Fast cross-platform HTTP benchmarking tool written in Go|https://github.com/codesenberg/bombardier
-Web|[Tool] Hoppscotch: Open-Source API Development Ecosystem|https://hoppscotch.io
+Web|[Tool] bombardier: Fast cross-platform HTTP benchmarking tool written in Go|https://github.com/codesenberg/bombardier
+Web|[Tool] hoppscotch: Open-Source API Development Ecosystem|https://hoppscotch.io
 Writing|[Diagram] D2: Declarative Diagramming|https://d2lang.com
 Writing|[Diagram] markmap: Visualize your Markdown with mindmaps|https://markmap.js.org
 Writing|[Digaram] Diagon: Interactive ASCII art diagram generators|https://github.com/ArthurSonzogni/Diagon
@@ -544,7 +553,7 @@ Writing|[Guide] Microsoft Writing Style Guide|https://learn.microsoft.com/en-us/
 Writing|[Slide] presenterm: A markdown terminal slideshow tool|https://mfontanini.github.io/presenterm
 Writing|[Slide] Slides: Terminal based presentation tool|https://maaslalani.com/slides
 Writing|[Slide] Slidev: Presentation Slides for Developers|https://sli.dev
-Writing|[Tool] Vale: An open-source, command-line tool that brings your editorial style guide to life|https://vale.sh
+Writing|[Tool] vale: An open-source, command-line tool that brings your editorial style guide to life|https://vale.sh
 Zig|[Learning] Learning Zig|https://openmymind.net/learning_zig
 Zig|[Learning] Ziglings: Learn the ⚡Zig programming language by fixing tiny broken programs|https://codeberg.org/ziglings/exercises
 Zig|[Lib] httpz: An HTTP/1.1 server for Zig|https://github.com/karlseguin/http.zig
