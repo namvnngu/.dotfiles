@@ -1,0 +1,1 @@
+dotnet restore ignore the HTTP cache: dotnet restore --no-http-cache --force --interactive
